@@ -1,6 +1,6 @@
 <div align="center">
   
-  **SWE | GAME DEV | BACKEND DEV | REVERSE ENG** &nbsp; <img src="./buttons/UPBQ63J3OFKWFQSGHHRDKEZDJXJZZB4N.gif" height="28" align="absmiddle">
+  **SWE | BACKEND DEV** &nbsp; <img src="./buttons/UPBQ63J3OFKWFQSGHHRDKEZDJXJZZB4N.gif" height="28" align="absmiddle">
   
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
